@@ -1,0 +1,2 @@
+{"model": "human", "checkpoint": "epoch_1", "n_samples": 3, "distinct_2": 0.7328, "near_duplicate_rate": 0.3333, "task_type": "completion"}
+{"model": "human", "checkpoint": "epoch_1", "n_samples": 8, "distinct_2": 0.7568, "near_duplicate_rate": 0.0, "task_type": "constraint"}

@@ -1,0 +1,1 @@
+{"model": "ground_truth", "checkpoint": "epoch_1", "n_samples": 601, "distinct_2": 0.3423, "near_duplicate_rate": 0.0, "task_type": "completion"}

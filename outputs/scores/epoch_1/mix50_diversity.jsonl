@@ -1,0 +1,2 @@
+{"model": "mix50", "checkpoint": "epoch_1", "n_samples": 1792, "distinct_2": 0.2082, "near_duplicate_rate": 0.0004, "task_type": "completion"}
+{"model": "mix50", "checkpoint": "epoch_1", "n_samples": 8, "distinct_2": 0.8, "near_duplicate_rate": 0.0, "task_type": "constraint"}

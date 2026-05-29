@@ -1,0 +1,8 @@
+{"sample_id": "cs_001", "evaluator": "constraint_checker", "dimension": "instruction_following", "score": 0.75, "details": {"banned_absent": true, "required_present": true, "time_respected": true, "diet_valid": false}}
+{"sample_id": "cs_002", "evaluator": "constraint_checker", "dimension": "instruction_following", "score": 1.0, "details": {"banned_absent": true, "required_present": true, "time_respected": true, "diet_valid": true}}
+{"sample_id": "cs_003", "evaluator": "constraint_checker", "dimension": "instruction_following", "score": 1.0, "details": {"banned_absent": true, "required_present": true, "time_respected": true, "diet_valid": true}}
+{"sample_id": "cs_004", "evaluator": "constraint_checker", "dimension": "instruction_following", "score": 0.5, "details": {"banned_absent": true, "required_present": false, "time_respected": true, "diet_valid": false}}
+{"sample_id": "cs_005", "evaluator": "constraint_checker", "dimension": "instruction_following", "score": 1.0, "details": {"banned_absent": true, "required_present": true, "time_respected": true, "diet_valid": true}}
+{"sample_id": "cs_006", "evaluator": "constraint_checker", "dimension": "instruction_following", "score": 1.0, "details": {"banned_absent": true, "required_present": true, "time_respected": true, "diet_valid": true}}
+{"sample_id": "cs_007", "evaluator": "constraint_checker", "dimension": "instruction_following", "score": 1.0, "details": {"banned_absent": true, "required_present": true, "time_respected": true, "diet_valid": true}}
+{"sample_id": "cs_008", "evaluator": "constraint_checker", "dimension": "instruction_following", "score": 1.0, "details": {"banned_absent": true, "required_present": true, "time_respected": true, "diet_valid": true}}
